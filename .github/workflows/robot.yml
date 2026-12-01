@@ -1,0 +1,35 @@
+name: Robot quet TikTok
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 6h sang gio Viet Nam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robot
+  cancel-in-progress: false
+
+jobs:
+  quet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cai yt-dlp
+        run: pip install -U "yt-dlp[default,curl-cffi]"
+      - name: Quet kenh
+        run: python scripts/scan.py
+      - name: Luu ket qua
+        run: |
+          git config user.name "robot-tiktok"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Cap nhat so lieu $(TZ=Asia/Ho_Chi_Minh date '+%d/%m/%Y %H:%M')" || echo "Khong co thay doi"
+          git pull --rebase || true
+          git push
