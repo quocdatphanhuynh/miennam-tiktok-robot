@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-02 07:39",
+ "cap_nhat": "2026-12-03 07:57",
  "ngay_bat_dau": "2026-12-01",
  "khu_vuc": [
   {
@@ -14,42 +14,42 @@
    "ma": "BinhDuong",
    "hashtag": "#OPPOBinhDuong",
    "so_kenh": 104,
-   "doc_duoc": 98
+   "doc_duoc": 100
   },
   {
    "ten": "Bình Phước",
    "ma": "BinhPhuoc",
    "hashtag": "#OPPOBinhPhuoc",
    "so_kenh": 85,
-   "doc_duoc": 75
+   "doc_duoc": 76
   },
   {
    "ten": "Cà Mau",
    "ma": "CaMau",
    "hashtag": "#OPPOCaMau",
    "so_kenh": 87,
-   "doc_duoc": 72
+   "doc_duoc": 76
   },
   {
    "ten": "Cần Thơ",
    "ma": "CanTho",
    "hashtag": "#OPPOCanTho",
    "so_kenh": 71,
-   "doc_duoc": 60
+   "doc_duoc": 61
   },
   {
    "ten": "Kiên Giang",
    "ma": "KienGiang",
    "hashtag": "#OPPOKienGiang",
    "so_kenh": 51,
-   "doc_duoc": 48
+   "doc_duoc": 47
   },
   {
    "ten": "Long An",
    "ma": "LongAn",
    "hashtag": "#OPPOLongAn",
    "so_kenh": 79,
-   "doc_duoc": 73
+   "doc_duoc": 72
   },
   {
    "ten": "Tiền Giang",
@@ -63,21 +63,21 @@
    "ma": "VinhLong",
    "hashtag": "#OPPOVinhLong",
    "so_kenh": 61,
-   "doc_duoc": 50
+   "doc_duoc": 51
   },
   {
    "ten": "Đồng Nai",
    "ma": "DongNai",
    "hashtag": "#OPPODongNai",
    "so_kenh": 103,
-   "doc_duoc": 97
+   "doc_duoc": 98
   },
   {
    "ten": "Đồng Tháp",
    "ma": "DongThap",
    "hashtag": "#OPPODongThap",
    "so_kenh": 47,
-   "doc_duoc": 41
+   "doc_duoc": 40
   }
  ]
 }
