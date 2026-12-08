@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-07 06:43",
+ "cap_nhat": "2026-12-08 06:55",
  "ngay_bat_dau": "2026-12-01",
  "khu_vuc": [
   {
@@ -7,35 +7,35 @@
    "ma": "AnGiang",
    "hashtag": "#OPPOAnGiang",
    "so_kenh": 71,
-   "doc_duoc": 66
+   "doc_duoc": 62
   },
   {
    "ten": "Bình Dương",
    "ma": "BinhDuong",
    "hashtag": "#OPPOBinhDuong",
    "so_kenh": 104,
-   "doc_duoc": 101
+   "doc_duoc": 100
   },
   {
    "ten": "Bình Phước",
    "ma": "BinhPhuoc",
    "hashtag": "#OPPOBinhPhuoc",
    "so_kenh": 85,
-   "doc_duoc": 51
+   "doc_duoc": 48
   },
   {
    "ten": "Cà Mau",
    "ma": "CaMau",
    "hashtag": "#OPPOCaMau",
    "so_kenh": 87,
-   "doc_duoc": 74
+   "doc_duoc": 70
   },
   {
    "ten": "Cần Thơ",
    "ma": "CanTho",
    "hashtag": "#OPPOCanTho",
    "so_kenh": 71,
-   "doc_duoc": 47
+   "doc_duoc": 46
   },
   {
    "ten": "Kiên Giang",
@@ -63,7 +63,7 @@
    "ma": "VinhLong",
    "hashtag": "#OPPOVinhLong",
    "so_kenh": 61,
-   "doc_duoc": 50
+   "doc_duoc": 49
   },
   {
    "ten": "Đồng Nai",
@@ -77,7 +77,7 @@
    "ma": "DongThap",
    "hashtag": "#OPPODongThap",
    "so_kenh": 47,
-   "doc_duoc": 39
+   "doc_duoc": 36
   }
  ]
 }
