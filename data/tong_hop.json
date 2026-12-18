@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-17 06:29",
+ "cap_nhat": "2026-12-18 06:30",
  "ngay_bat_dau": "2026-12-01",
  "khu_vuc": [
   {
@@ -14,14 +14,14 @@
    "ma": "BinhDuong",
    "hashtag": "#OPPOBinhDuong",
    "so_kenh": 104,
-   "doc_duoc": 81
+   "doc_duoc": 82
   },
   {
    "ten": "Bình Phước",
    "ma": "BinhPhuoc",
    "hashtag": "#OPPOBinhPhuoc",
    "so_kenh": 85,
-   "doc_duoc": 43
+   "doc_duoc": 42
   },
   {
    "ten": "Cà Mau",
@@ -35,7 +35,7 @@
    "ma": "CanTho",
    "hashtag": "#OPPOCanTho",
    "so_kenh": 71,
-   "doc_duoc": 35
+   "doc_duoc": 32
   },
   {
    "ten": "Kiên Giang",
