@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-23 06:33",
+ "cap_nhat": "2026-12-24 06:35",
  "ngay_bat_dau": "2026-12-01",
  "khu_vuc": [
   {
@@ -14,7 +14,7 @@
    "ma": "BinhDuong",
    "hashtag": "#OPPOBinhDuong",
    "so_kenh": 104,
-   "doc_duoc": 82
+   "doc_duoc": 83
   },
   {
    "ten": "Bình Phước",
@@ -42,7 +42,7 @@
    "ma": "KienGiang",
    "hashtag": "#OPPOKienGiang",
    "so_kenh": 51,
-   "doc_duoc": 42
+   "doc_duoc": 41
   },
   {
    "ten": "Long An",
